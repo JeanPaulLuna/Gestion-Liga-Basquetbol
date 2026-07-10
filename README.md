@@ -11,5 +11,5 @@ Sistema web desarrollado con Laravel para la gestión de una liga de básquetbol
 
 ## Desarrollador
 Jose Jean Paul Luna Quino
-Luis
-Jorge
+Jose Luis QuispeHuaman Vargas
+Jorge Luis Baca Yalico
